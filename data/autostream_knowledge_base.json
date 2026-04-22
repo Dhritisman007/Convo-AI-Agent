@@ -1,0 +1,26 @@
+{
+  "company_name": "AutoStream",
+  "product_summary": "AutoStream is a SaaS product that provides automated video editing tools for content creators.",
+  "plans": [
+    {
+      "name": "Basic",
+      "price": "$29/month",
+      "video_limit": "10 videos/month",
+      "resolution": "720p resolution",
+      "features": []
+    },
+    {
+      "name": "Pro",
+      "price": "$79/month",
+      "video_limit": "Unlimited videos",
+      "resolution": "4K resolution",
+      "features": [
+        "AI captions"
+      ]
+    }
+  ],
+  "policies": [
+    "No refunds after 7 days.",
+    "24/7 support is available only on the Pro plan."
+  ]
+}
